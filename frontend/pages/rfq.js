@@ -1,0 +1,1 @@
+export default function RFQ(){return (<main className='max-w-6xl mx-auto p-4'><h2 className='text-2xl'>Request a Quote</h2><p>RFQ form coming soon.</p></main>)}

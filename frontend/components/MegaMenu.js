@@ -1,0 +1,2 @@
+import Link from 'next/link'
+export default function MegaMenu(){return (<div className='bg-white shadow-sm'><div className='max-w-6xl mx-auto grid grid-cols-4 gap-4 p-4'><div><h4 className='font-bold'>Hardware</h4><ul className='mt-2 space-y-1'><li><Link href='/products?category=laptops'>Laptops</Link></li></ul></div><div><h4 className='font-bold'>Networking</h4></div><div><h4 className='font-bold'>Security</h4></div><div><h4 className='font-bold'>Services</h4></div></div></div>)}

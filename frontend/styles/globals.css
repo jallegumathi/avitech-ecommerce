@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{--primary:#0a4da2;--accent:#ff7a00}
+body{@apply bg-gray-50 text-gray-800}

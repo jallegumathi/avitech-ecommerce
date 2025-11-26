@@ -1,0 +1,17 @@
+[
+  {
+    "model": "products.product",
+    "pk": 1,
+    "fields": {
+      "sku": "DL-INTEL-5400",
+      "name": "Dell Latitude 5400",
+      "category": 1,
+      "brand": 1,
+      "description": "Business laptop",
+      "price": "120000.00",
+      "stock_quantity": 10,
+      "product_image1": "",
+      "warranty": "1 year"
+    }
+  }
+]

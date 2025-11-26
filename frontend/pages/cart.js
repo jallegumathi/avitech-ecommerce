@@ -1,0 +1,2 @@
+import {useState,useEffect} from 'react'
+export default function Cart(){const [cart,setCart]=useState([]);useEffect(()=>setCart(JSON.parse(localStorage.getItem('cart')||'[]')),[]); return (<main className='max-w-6xl mx-auto p-4'><h2 className='text-2xl'>Cart</h2><p>Checkout from cart via MPesa in app.</p></main>)}
