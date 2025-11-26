@@ -67,6 +67,106 @@ const testimonials = [
   }
 ]
 
+const shopMenuCategories = [
+  {
+    name: 'Laptops',
+    filters: ['Ultrabook', 'Business', 'Rugged', 'Touch'],
+    items: [
+      {
+        title: 'HP EliteBook 840 G10',
+        model: '13th Gen Intel® Core™ i7, 16GB RAM, 512GB SSD, 14” FHD, LTE ready',
+        price: 'KES 185,000',
+        stock: 'In stock · Same-day delivery Nairobi',
+        image: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80',
+        specs: ['Windows 11 Pro', '3-year onsite warranty', 'Fingerprint + IR camera']
+      },
+      {
+        title: 'Lenovo ThinkPad X1 Carbon Gen 11',
+        model: 'Intel® vPro®, 32GB RAM, 1TB SSD, 14” 2.8K OLED',
+        price: 'KES 268,000',
+        stock: 'Preorder · 3-5 days',
+        image: 'https://images.unsplash.com/photo-1517059224940-d4af9eec41e5?auto=format&fit=crop&w=600&q=80',
+        specs: ['Dolby Vision', 'Wi‑Fi 6E', 'RapidCharge 65W USB-C']
+      }
+    ]
+  },
+  {
+    name: 'Desktops & Workstations',
+    filters: ['Small Form Factor', 'Tower', 'Graphics ready', 'POS'],
+    items: [
+      {
+        title: 'Dell OptiPlex 7010 SFF',
+        model: 'Core i5 13th Gen, 16GB RAM, 512GB SSD, Win 11 Pro',
+        price: 'KES 115,000',
+        stock: 'In stock · 30 units',
+        image: 'https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=600&q=80',
+        specs: ['Dual monitor ready', 'Tool-less chassis', '3-year ProSupport']
+      },
+      {
+        title: 'HP Z2 Mini G9 Workstation',
+        model: 'Intel® Xeon®, NVIDIA T1000, 32GB RAM, 1TB NVMe',
+        price: 'KES 245,000',
+        stock: 'On order · 7 days',
+        image: 'https://images.unsplash.com/photo-1527443195645-2883bcb56c5d?auto=format&fit=crop&w=600&q=80',
+        specs: ['ISV certified', 'VR-ready', 'ISV graphics drivers']
+      }
+    ]
+  },
+  {
+    name: 'Servers & Storage',
+    filters: ['Rack', 'Tower', 'HCI', 'SAN/NAS'],
+    items: [
+      {
+        title: 'HPE ProLiant DL380 Gen11',
+        model: '2x Intel® Xeon® Silver, 64GB DDR5, 8x 2.4TB SAS, iLO Advanced',
+        price: 'KES 1,950,000',
+        stock: 'Built-to-order · 10 days',
+        image: 'https://images.unsplash.com/photo-1620729842115-4e0be944061f?auto=format&fit=crop&w=600&q=80',
+        specs: ['Dual PSU', 'RAID 10 configured', 'Next-business-day onsite']
+      },
+      {
+        title: 'Synology RackStation RS1221+',
+        model: 'AMD Ryzen V1500B, 8-bay NAS, 4GB ECC RAM expandable',
+        price: 'KES 285,000',
+        stock: 'In stock · Includes rail kit',
+        image: 'https://images.unsplash.com/photo-1582719478248-1d77287fa1c5?auto=format&fit=crop&w=600&q=80',
+        specs: ['Active backup suite', 'Snapshot replication', '10GbE ready']
+      }
+    ]
+  },
+  {
+    name: 'Networking & Power',
+    filters: ['Wi‑Fi 6', 'PoE', 'SD‑WAN', 'UPS'],
+    items: [
+      {
+        title: 'Cisco Catalyst 9300 24p PoE+',
+        model: 'Layer 3 switch, DNA Essentials, 715W PoE budget',
+        price: 'KES 720,000',
+        stock: 'In stock · Includes smart licensing setup',
+        image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80',
+        specs: ['StackWise-1T', 'MAB/802.1X', 'Redundant PSU slot']
+      },
+      {
+        title: 'APC Smart-UPS 3000VA',
+        model: 'LCD, pure sine wave, network card ready, 6x IEC outlets',
+        price: 'KES 198,000',
+        stock: 'Ships in 48hrs',
+        image: 'https://images.unsplash.com/photo-1587573089734-09cb79d55ccb?auto=format&fit=crop&w=600&q=80',
+        specs: ['4-year warranty option', 'Battery health alerts', 'Rack/tower convertible']
+      }
+    ]
+  }
+]
+
+const commerceFeatures = [
+  'Category-level filters, sorting, wishlists, and product comparison',
+  'B2C cart checkout with MPesa STK push and card gateways',
+  'B2B quote mode with tax-exempt pricing, approval routing, and CSV exports',
+  'Multi-branch delivery addresses, pickup options, and invoicing',
+  'Inventory visibility with lead times, warranty info, and serial tracking',
+  'WhatsApp pre-sales chat with deep links from every product card'
+]
+
 const blogHighlights = [
   {
     title: 'Firewall sizing guide for growing teams',
@@ -121,6 +221,121 @@ export default function Home() {
                 <p className='text-gray-600 text-sm leading-relaxed'>{c.description}</p>
               </Link>
             ))}
+          </div>
+        </section>
+
+        <section className='bg-white rounded-xl border border-gray-100 shadow-sm p-6 md:p-8'>
+          <div className='flex flex-col md:flex-row md:items-center md:justify-between gap-3'>
+            <div>
+              <h2 className='section-title mb-1'>Shop menus & featured inventory</h2>
+              <p className='section-subtitle mb-0'>Laptops, desktops, servers, networking, and power—each with live specs, pricing, and cart/quote options.</p>
+            </div>
+            <div className='flex gap-2 flex-wrap'>
+              <Link href='/products' className='btn-primary'>Open full catalog</Link>
+              <Link href='/cart' className='btn-accent'>View cart</Link>
+              <Link href='/rfq' className='btn-primary bg-white text-primary border border-primary shadow-none'>Request quote</Link>
+            </div>
+          </div>
+
+          <div className='grid md:grid-cols-2 gap-4 mt-6'>
+            {shopMenuCategories.map((category) => (
+              <article key={category.name} className='p-4 rounded-lg border border-gray-100 hover:border-primary transition bg-gray-50'>
+                <div className='flex items-start justify-between gap-3'>
+                  <div>
+                    <h3 className='text-xl font-bold text-primary'>{category.name}</h3>
+                    <div className='flex flex-wrap gap-2 mt-2 text-xs text-gray-600'>
+                      {category.filters.map((filter) => (
+                        <span key={filter} className='px-2 py-1 rounded-full bg-white border border-gray-200'>
+                          {filter}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                  <div className='text-right text-xs text-gray-500'>
+                    <div>Compare</div>
+                    <div>Wishlist</div>
+                    <div>Bulk CSV upload</div>
+                  </div>
+                </div>
+
+                <div className='mt-4 space-y-4'>
+                  {category.items.map((item) => (
+                    <div key={item.title} className='bg-white rounded-lg p-3 border border-gray-100 shadow-sm'>
+                      <div className='grid grid-cols-1 sm:grid-cols-3 gap-3'>
+                        <div className='sm:col-span-1'>
+                          <div className='aspect-video rounded-lg bg-gray-100 overflow-hidden flex items-center justify-center'>
+                            <img src={item.image} alt={item.title} className='h-full w-full object-cover' />
+                          </div>
+                        </div>
+                        <div className='sm:col-span-2 flex flex-col gap-2'>
+                          <div className='flex items-start justify-between gap-3'>
+                            <div>
+                              <h4 className='font-semibold text-lg'>{item.title}</h4>
+                              <p className='text-sm text-gray-600'>{item.model}</p>
+                            </div>
+                            <div className='text-right'>
+                              <div className='font-bold text-primary'>{item.price}</div>
+                              <div className='text-xs text-green-600'>{item.stock}</div>
+                            </div>
+                          </div>
+                          <div className='flex flex-wrap gap-2 text-xs text-gray-600'>
+                            {item.specs.map((spec) => (
+                              <span key={spec} className='px-2 py-1 bg-blue-50 text-primary rounded-full border border-blue-100'>
+                                {spec}
+                              </span>
+                            ))}
+                          </div>
+                          <div className='flex flex-wrap gap-2 mt-2'>
+                            <button className='btn-primary text-sm'>Add to cart</button>
+                            <button className='btn-accent text-sm'>Request quote</button>
+                            <button className='px-3 py-2 rounded border text-sm'>Compare</button>
+                            <button className='px-3 py-2 rounded border text-sm'>Add to wishlist</button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className='grid md:grid-cols-3 gap-4'>
+          <div className='card p-5 border border-gray-100'>
+            <h3 className='text-xl font-bold text-primary'>Enterprise commerce controls</h3>
+            <p className='text-gray-600 mt-2 leading-relaxed'>
+              Product compare, wishlists, approvals, cost-center tagging, and export-to-CSV for finance. Designed for both cart checkout and RFQ-mode ordering.
+            </p>
+            <div className='mt-3 space-y-1 text-sm text-gray-700'>
+              <div>• Tiered pricing with tax-inclusive/exclusive toggles</div>
+              <div>• Delivery SLAs with pickup and multi-address support</div>
+              <div>• Audit-friendly payment & MPesa logs</div>
+            </div>
+          </div>
+          <div className='card p-5 border border-gray-100'>
+            <h3 className='text-xl font-bold text-primary'>Guided buying journeys</h3>
+            <p className='text-gray-600 mt-2 leading-relaxed'>
+              Search, filters, and side-by-side specs keep buyers confident. Sales can jump in via WhatsApp with prefilled product names and links.
+            </p>
+            <div className='mt-3 flex flex-wrap gap-2 text-xs text-gray-600'>
+              {commerceFeatures.map((feature) => (
+                <span key={feature} className='px-2 py-1 bg-blue-50 text-primary rounded border border-blue-100'>
+                  {feature}
+                </span>
+              ))}
+            </div>
+          </div>
+          <div className='card p-5 border border-gray-100'>
+            <h3 className='text-xl font-bold text-primary'>Operational dashboards</h3>
+            <p className='text-gray-600 mt-2 leading-relaxed'>
+              Exportable inventory, order timelines, payment verification, SLA timers, and staff assignments keep fulfillment tight.
+            </p>
+            <ul className='mt-3 space-y-2 text-sm text-gray-700'>
+              <li>• Inventory & lead times surfaced per SKU</li>
+              <li>• Order status: Pending → Paid → Processing → Shipped → Completed</li>
+              <li>• Tickets and RFQs routed to Sales/Support dashboards</li>
+            </ul>
           </div>
         </section>
 
